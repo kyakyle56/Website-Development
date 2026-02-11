@@ -1,0 +1,43 @@
+body {background-color: rgb(219, 220, 236);}
+h1   {color: rgb(23, 26, 27);}
+p    {color: rgb(182, 12, 12);}
+
+header{
+    background-color: lightgray;
+    padding: 10px;
+    text-align: left;
+    font-size: 32px;
+    color: black;
+}
+
+nav {
+    float: left;
+    width: 200px;
+    background-color: lightgray; 
+    padding: 20px;
+
+   
+   
+}
+
+section::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+
+
+footer{
+    background-color: lightgray;
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+    color: black;
+}
+
+nav ul  {
+   list-style-type: none;
+  padding: 0%;
+}
+
